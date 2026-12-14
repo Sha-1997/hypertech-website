@@ -13,11 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://YOUR-ACTUAL-VERCEL-DOMAIN"),
+  metadataBase: new URL("https://hypertech-website-uae.vercel.app"),
 
-  alternates: {
-    canonical: "/",
-  },
   
   title: "iPhone 17 Pro Offers in UAE | HyperTech",
 
@@ -31,13 +28,17 @@ export const metadata: Metadata = {
     "HyperTech",
     "Smartphones UAE",
   ],
+  
+  alternates: {
+    canonical: "/",
+  },
 
   openGraph: {
     title: "iPhone 17 Pro Offers | HyperTech",
-    description:
-      "Discover premium smartphone offers at HyperTech.",
+    description: "Discover premium smartphone offers at HyperTech.",
     type: "website",
     siteName: "HyperTech",
+    locale: "en_AE",
     images: ["/iphone.png"],
   },
 
